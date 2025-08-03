@@ -1,0 +1,33 @@
+caption{ font-style: italic; 
+    font-size: 1px;
+    background-color: silver;
+    font-size: 15px;
+    border-top: 15px; 
+    padding-top: 5px;}
+
+table{ width: 60%;
+    text-align: center;
+    border-right: 10px; 
+    background-color: silver;
+    padding-right: 10px; 
+    border-color: black;
+    border-bottom: 10px; 
+    background-color: silver;
+    padding-bottom: 10px; 
+    border-color: black;
+    border-left: 10px; 
+    background-color: silver;
+    border-color: black; 
+    border-style: none;
+    padding-left: 10px;}
+
+
+
+
+
+
+
+
+
+
+
